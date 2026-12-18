@@ -1,14 +1,13 @@
 # Analytics
 
-> **Last updated:** 2026-10-30
+> **Last updated:** 2026-12-18
 
 > ### Disclaimer
-> 
-> This game uses Analytics. All data collected is related to performance, gameplay, and compatibility. We do not collect anything that identifies you directly, such as names or account ids.
+>
+> This game gathers analytics and replays. All data collected is related to performance, gameplay, compatibility, and debugging. We do not collect anything that identifies you directly, such as names or account ids.
 > If you want to know the details of what is being collected, the comprehensive list can be found on [GitHub](https://github.com/TheAshenWolf/Demons/blob/development/analytics.md).
 > 
-> The data is sent using a Discord webhook. You can withdraw your consent at any later time in Settings -> General.
-> 
+> The data is sent using a Discord webhook. You can change your preferences anytime in Settings -> General.
 > As this app is in development, enabling the analytics would be much appreciated.
 
 Discord Privacy Policy can be found [here](https://discord.com/privacy/). 
